@@ -1,0 +1,61 @@
+.product-card {
+    width: 250px;
+    border: 1px solid #eee;
+    padding: 15px;
+    position: relative;
+    text-align: center;
+    transition: box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.product-image-wrapper {
+    position: relative;
+}
+
+.product-image-wrapper img {
+    width: 100%;
+}
+
+/* NOVINKA BADGE */
+
+.badge-new {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #27ae60;
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+/* DOPRAVA TEXT */
+
+.shipping-info {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #555;
+}
+
+/* ADD TO CART HOVER */
+
+.add-to-cart {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.2s ease;
+}
+
+.product-card:hover .add-to-cart {
+    opacity: 1;
+    transform: translateY(0);
+}
